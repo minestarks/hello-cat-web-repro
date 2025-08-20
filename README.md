@@ -1,26 +1,18 @@
-# Hello World Sample
+# Hello World Sample with Cat Chat Participant
 
-This is a Hello World Web Extension example that shows you how to write a extension that runs in VS Code Web (alone)
-
-Guide for this sample: https://code.visualstudio.com/api/extension-guides/web-extensions.
+This is a mash-up of [helloworld-web-sample](https://github.com/microsoft/vscode-extension-samples/tree/main/helloworld-web-sample) and [chat-sample](https://github.com/microsoft/vscode-extension-samples/tree/main/chat-sample) , intended to demonstrate that chat participants don't seem to work in web extensions.
 
 
-## VS Code API
 
-### `vscode` module
+- Build and deploy as described in https://github.com/microsoft/vscode-extension-samples/tree/main/helloworld-web-sample#readme
+- In Chat window, reference `@cat` 
 
-- [`commands.registerCommand`](https://code.visualstudio.com/api/references/vscode-api#commands.registerCommand)
-- [`window.showInformationMessage`](https://code.visualstudio.com/api/references/vscode-api#window.showInformationMessage)
+Expected: 
 
-### Contribution Points
+Cat responds
 
-- [`browser`](https://code.visualstudio.com/api/references/extension-manifest)
+Actual:
 
-- [`contributes.commands`](https://code.visualstudio.com/api/references/contribution-points#contributes.commands)
+Chat response hangs forever
 
-## Running the Sample
 
-- Run `npm install` in terminal to install dependencies
-- Run the `Run Web Extension` target in the Debug View. This will:
-	- Start a task `npm: watch` to compile the code
-	- Run the extension in a new VS Code window that contains a web extension host
